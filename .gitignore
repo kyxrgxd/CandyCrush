@@ -1,0 +1,81 @@
+# Tags and layers
+!/ProjectSettings/TagManager.asset
+
+# Unity generated folders
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+MemoryCaptures/
+
+# Unity VCS
+.plastic/
+*ignore.conf
+
+# Unity tutorial files
+TutorialInfo/
+Assets/TutorialInfo.meta
+Assets/TextMesh Pro/Examples & Extras
+Assets/TextMesh Pro/Examples & Extras.meta
+
+# Cache files
+[Ll]ightmap[Aa]tlas-[Cc]ache/
+[Cc]ache/
+
+# User-specific settings
+UserSettings/
+.vscode/
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.iml
+*.DotSettings.user
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary or backup files
+*.tmp
+*.bak
+*.swp
+*.dmp
+*.meta~
+*_Backup/
+
+# Unity packages and exported assets
+*.unitypackage
+
+# Unity Burst debug files
+*_BurstDebugInformation_DoNotShip/
+
+# Generated APKs or builds
+*.apk
+*.exe
+*.app
+*.ipa
+
+# Include all meta files
+!*.meta
+
+# Include essential asset files
+!/ProjectSettings/*.asset
+!/Assets/**/*.asset
+!/Scenes/**/*.unity
+
+# Exclude tutorial examples and extras
+Assets/TextMesh Pro/Examples & Extras
+Assets/TextMesh Pro/Examples & Extras.meta
+
+# Vsconfig
+.vsconfig

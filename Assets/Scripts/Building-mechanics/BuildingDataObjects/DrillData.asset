@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fedecb7cfa884eef97476086b6f519b3, type: 3}
+  m_Name: DrillData
+  m_EditorClassIdentifier: 
+  buildingName: Mining Drill
+  category: 1
+  buildingPrefab: {fileID: 7291275029164496313, guid: 124bf427d4cbf9e40ac3ef34c242dd8c, type: 3}
+  ghostPrefab: {fileID: 4242385300999901099, guid: b5e4093f7c25acd40beb57ef05218753, type: 3}
+  size: {x: 3, y: 3}
+  isRotatable: 1

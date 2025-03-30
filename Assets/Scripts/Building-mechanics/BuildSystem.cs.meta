@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: c6170707018f7d6449f394f5035f4994
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - GameModes: {instanceID: 0}
+  - tilemap: {instanceID: 0}
+  - conveyorPrefab: {fileID: 5849183478828763584, guid: c3d523bc2c7ce984e829ffffd2fdefeb, type: 3}
+  - miningPrefab: {fileID: 7291275029164496313, guid: 124bf427d4cbf9e40ac3ef34c242dd8c, type: 3}
+  - productionPrefab: {fileID: 5344416171734381927, guid: c395fa8f4937fbf4cb20cbd839398da5, type: 3}
+  - conveyorGhostPrefab: {fileID: 5849183478828763584, guid: c3d523bc2c7ce984e829ffffd2fdefeb, type: 3}
+  - miningGhostPrefab: {fileID: 4242385300999901099, guid: b5e4093f7c25acd40beb57ef05218753, type: 3}
+  - productionGhostPrefab: {fileID: 7794179270379971202, guid: 54e721124d0125049803d63318e32c7b, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
